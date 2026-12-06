@@ -1,6 +1,6 @@
 import type { Notification } from "../types/notification";
 
-const BASE_URL = "http://localhost:3000";
+import { API_BASE_URL as BASE_URL } from "./config";
 
 interface NotificationsResponse {
   message: string;

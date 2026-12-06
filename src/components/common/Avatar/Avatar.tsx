@@ -7,7 +7,7 @@ interface AvatarProps {
   className?: string;
 }
 
-const CDN_BASE = "https://1p5nep1spk.ucarecd.net";
+import { CDN_BASE } from "../../../services/config";
 
 const UUID_PATTERN =
   /[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}/i;

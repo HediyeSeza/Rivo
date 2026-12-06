@@ -1,4 +1,4 @@
-const API_BASE_URL = import.meta.env.VITE_API_URL || "http://localhost:3000";
+import { API_BASE_URL } from "./config";
 
 export class ApiError extends Error {
   readonly status: number;
@@ -14,13 +14,6 @@ const request = async <T>(
   endpoint: string,
   options: RequestInit = {},
 ): Promise<T> => {
-  if (!API_BASE_URL) {
-    throw new ApiError(
-      "VITE_API_URL is not configured. Add it to the project's .env file.",
-      0,
-    );
-  }
-
   const token = localStorage.getItem("rivo_token");
   const isFormData = options.body instanceof FormData;
   const headers = new Headers(options.headers);

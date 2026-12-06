@@ -15,7 +15,7 @@ import {
 
 import Comments from "./Comments/Comments";
 
-const CDN_BASE = "https://1p5nep1spk.ucarecd.net";
+import { CDN_BASE } from "../../../services/config";
 
 interface PostCardProps {
   postId: string;

@@ -7,9 +7,7 @@ import FollowButton from "../../FollowButton/FollowButton";
 import type { User } from "../../../types/user";
 
 import { getRecommendedUsers } from "../../../services/userApi";
-
-const CDN_BASE =
-  "https://1p5nep1spk.ucarecd.net";
+import { CDN_BASE } from "../../../services/config";
 
 const resolveAvatarUrl = (
   image: string | null | undefined,
