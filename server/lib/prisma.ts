@@ -1,5 +1,15 @@
 import { PrismaClient } from "../app/generated/prisma/client";
 import { withAccelerate } from "@prisma/extension-accelerate";
+import path from "node:path";
+
+// On Vercel the build path is gone at runtime, so point Prisma at the engine
+// that outputFileTracingIncludes copied next to the generated client.
+if (process.env.VERCEL && !process.env.PRISMA_QUERY_ENGINE_LIBRARY) {
+  process.env.PRISMA_QUERY_ENGINE_LIBRARY = path.join(
+    process.cwd(),
+    "app/generated/prisma/libquery_engine-rhel-openssl-3.0.x.so.node",
+  );
+}
 
 const globalForPrisma = global as unknown as {
   prisma: PrismaClient;
