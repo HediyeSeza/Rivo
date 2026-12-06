@@ -6,13 +6,19 @@ import { toggleLikePost } from "../../../../services/postApi";
 
 import { useAuth } from "../../../../context/AuthContext";
 
+export type LikeMessageType = "success" | "error" | "info";
+
+export const OWN_POST_LIKE_MESSAGE = "You can't like your own post";
+
 interface LikeButtonProps {
   postId: string;
+  /** Author of the post; liking your own post is not allowed. */
+  authorId?: string;
   likes?: {
     userId: string;
   }[];
   likesCount?: number;
-  onMessage?: (message: string) => void;
+  onMessage?: (message: string, type: LikeMessageType) => void;
   onLikeChange?: (postId: string, isLiked: boolean) => void;
 }
 
@@ -48,6 +54,7 @@ const saveLikedPosts = (
 
 const LikeButton = ({
   postId,
+  authorId,
   likes = [],
   likesCount = 0,
   onMessage,
@@ -59,6 +66,8 @@ const LikeButton = ({
   const [isLiked, setIsLiked] = useState(false);
   const [count, setCount] = useState(likesCount);
   const [isLoading, setIsLoading] = useState(false);
+
+  const isOwnPost = Boolean(user && authorId && authorId === user.id);
 
   useEffect(() => {
     if (!user) {
@@ -87,19 +96,27 @@ const LikeButton = ({
       return;
     }
 
+    // The API does not allow liking your own post, so explain it
+    // here instead of sending a request that is bound to fail.
+    if (isOwnPost) {
+      onMessage?.(OWN_POST_LIKE_MESSAGE, "info");
+      return;
+    }
+
     try {
       setIsLoading(true);
 
       const response = await toggleLikePost(postId);
 
-      onMessage?.(response.message);
-
       if (!response.success) {
+        onMessage?.(response.message || "Couldn't update the like. Please try again.", "error");
         return;
       }
 
       const liked =
         response.message === "Post liked successfully";
+
+      onMessage?.(liked ? "Post liked" : "Like removed", "success");
 
       const likedPosts = getLikedPosts(user.id);
 
@@ -135,9 +152,10 @@ const LikeButton = ({
       );
 
       onMessage?.(
-        error instanceof Error
+        error instanceof Error && error.message
           ? error.message
-          : "Something went wrong",
+          : "Couldn't update the like. Please try again.",
+        "error",
       );
     } finally {
       setIsLoading(false);
@@ -149,7 +167,15 @@ const LikeButton = ({
       type="button"
       onClick={handleLike}
       disabled={!user || isLoading}
-      aria-label={isLiked ? "Unlike post" : "Like post"}
+      aria-label={
+        isOwnPost
+          ? OWN_POST_LIKE_MESSAGE
+          : isLiked
+            ? "Unlike post"
+            : "Like post"
+      }
+      title={isOwnPost ? OWN_POST_LIKE_MESSAGE : undefined}
+      aria-disabled={isOwnPost || undefined}
       className="
         flex
         cursor-pointer
@@ -162,6 +188,9 @@ const LikeButton = ({
         transition-colors
         duration-200
         hover:bg-black/5
+        aria-disabled:cursor-default
+        aria-disabled:opacity-60
+        aria-disabled:hover:bg-transparent
         disabled:cursor-not-allowed
         disabled:opacity-50
         dark:hover:bg-white/5

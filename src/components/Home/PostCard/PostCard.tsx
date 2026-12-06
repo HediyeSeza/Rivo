@@ -4,6 +4,7 @@ import { useState } from "react";
 import Icon from "../../common/Icon/Icon";
 import Avatar from "../../common/Avatar/Avatar";
 import LikeButton from "../../common/Selection/LikeButton/LikeButton";
+import type { LikeMessageType } from "../../common/Selection/LikeButton/LikeButton";
 import EditableContent from "../../common/EditableContent/EditableContent";
 
 
@@ -34,7 +35,7 @@ interface PostCardProps {
 
   commentsData: PostComment[];
 
-  onLikeMessage?: (message: string) => void;
+  onLikeMessage?: (message: string, type: LikeMessageType) => void;
   onLikeChange?: (postId: string, isLiked: boolean) => void;
 
   onCommentAdded?: (
@@ -491,6 +492,7 @@ const PostCard = ({
         <div className="mt-3 flex items-center gap-2">
           <LikeButton
             postId={postId}
+            authorId={authorId}
             likes={likesData}
             likesCount={likes}
             onMessage={onLikeMessage}

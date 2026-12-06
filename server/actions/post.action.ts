@@ -123,7 +123,7 @@ export async function toggleLike(postId: string): Promise<TogglePostLikeState> {
 
     if (session.user.id === post.authorId) {
       return {
-        message: "You can't like or dislike your post",
+        message: "You can't like your own post",
         success: false,
       };
     }

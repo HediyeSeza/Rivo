@@ -102,11 +102,11 @@ export async function PATCH(
     if (post.authorId === session.user.id) {
       return NextResponse.json(
         {
-          message: "You can't like or dislike your post",
+          message: "You can't like your own post",
           success: false,
         },
         {
-          status: 401,
+          status: 403,
         },
       );
     }

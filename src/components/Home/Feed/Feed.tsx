@@ -15,7 +15,7 @@ import { getUsernameFromEmail } from "../../../utils/getUsernameFromEmail";
 
 import Toast from "../../Toast/Toast";
 
-type ToastType = "success" | "error";
+type ToastType = "success" | "error" | "info";
 
 type PostWithAuthor = Post & {
   author: {
@@ -164,13 +164,11 @@ const Feed = () => {
      Like message
   ----------------------------------------- */
 
-  const handleLikeMessage = (message: string) => {
-    const isError = message.toLowerCase().includes("failed");
-
+  const handleLikeMessage = (message: string, type: ToastType) => {
     setLikeToast({
       id: Date.now(),
       message,
-      type: isError ? "error" : "success",
+      type,
     });
   };
 

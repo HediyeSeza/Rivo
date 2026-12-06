@@ -139,16 +139,15 @@ const EditProfileModal = ({
 
             <p
               className="
-                mt-0.5
-                max-w-[330px]
-                text-[12px]
+                mt-1
+                text-balance
+                text-[13px]
                 font-normal
-                leading-4
+                leading-5
                 text-[var(--color-content-muted)]
               "
             >
-              Make changes to your profile here. Click
-              save when you're done.
+              Update your photo and details, then save.
             </p>
           </div>
 
