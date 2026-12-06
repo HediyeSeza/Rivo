@@ -25,6 +25,7 @@ const ReplyInput = ({
   return (
     <div className="mt-3 flex flex-col gap-2">
       <textarea
+        dir="auto"
         value={content}
         onChange={(event) =>
           setContent(event.target.value)

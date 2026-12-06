@@ -439,6 +439,7 @@ const PostCard = ({
         ) : (
           <>
             <p
+              dir="auto"
               className="
                 whitespace-pre-wrap
                 break-words

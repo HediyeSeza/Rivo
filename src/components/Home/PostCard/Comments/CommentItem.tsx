@@ -194,6 +194,7 @@ const CommentItem = ({
             </div>
           ) : (
             <p
+              dir="auto"
               className="
                 mt-1
                 break-words

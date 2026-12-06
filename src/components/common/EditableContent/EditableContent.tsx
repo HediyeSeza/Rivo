@@ -58,6 +58,7 @@ const EditableContent = ({
   return (
     <div>
       <textarea
+        dir="auto"
         value={content}
         onChange={(event) => setContent(event.target.value)}
         rows={rows}

@@ -140,6 +140,7 @@ const Comments = ({
             )}
 
             <textarea
+        dir="auto"
               ref={textareaRef}
               value={content}
               onChange={(event) => setContent(event.target.value)}

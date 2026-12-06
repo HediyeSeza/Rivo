@@ -333,6 +333,7 @@ const EditProfileModal = ({
           </div>
 
           <textarea
+        dir="auto"
             id="profile-bio"
             value={bio}
             onChange={(event) => {

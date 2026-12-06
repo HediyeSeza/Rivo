@@ -507,7 +507,7 @@ const ProfileCard = ({
           </span>
 
           {user.bio && (
-            <p className="mt-3 text-center text-[14px] leading-6 text-(--color-content-secondary)">
+            <p dir="auto" className="mt-3 text-center text-[14px] leading-6 text-(--color-content-secondary)">
               {user.bio}
             </p>
           )}

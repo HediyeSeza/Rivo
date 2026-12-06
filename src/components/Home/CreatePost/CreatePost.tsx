@@ -194,6 +194,7 @@ const CreatePost = ({ onPostCreated }: CreatePostProps) => {
         />
 
         <textarea
+        dir="auto"
           placeholder="What's on your mind?"
           rows={1}
           value={content}
