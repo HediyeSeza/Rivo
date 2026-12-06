@@ -60,8 +60,8 @@ import replyLight from "../../../assets/icons/Light/arrow-Reply.svg";
 import cameraDark from "../../../assets/icons/Dark/camera.svg";
 import cameraLight from "../../../assets/icons/Light/camera.svg";
 
-import closeDark from "../../../assets/icons/Dark/Close.svg";
-import closeLight from "../../../assets/icons/Light/Close.svg";
+import closeDark from "../../../assets/icons/Dark/close.svg";
+import closeLight from "../../../assets/icons/Light/close.svg";
 
 import searchDark from "../../../assets/icons/Dark/search.svg";
 import searchLight from "../../../assets/icons/Light/search.svg";

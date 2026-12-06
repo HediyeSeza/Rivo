@@ -4,7 +4,7 @@
 
 @font-face {
   font-family: 'Yekan Bakh';
-  src: url('../assets/fonts/YekanBakh/YekanBakh-Regular.woff2')
+  src: url('../assets/fonts/yekan-bakh/YekanBakh-Regular.woff2')
     format('woff2');
   font-weight: 400;
   font-style: normal;
@@ -13,7 +13,7 @@
 
 @font-face {
   font-family: 'Yekan Bakh';
-  src: url('../assets/fonts/YekanBakh/YekanBakh-Bold.woff2')
+  src: url('../assets/fonts/yekan-bakh/YekanBakh-Bold.woff2')
     format('woff2');
   font-weight: 700;
   font-style: normal;
