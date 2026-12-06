@@ -59,8 +59,8 @@ const NotificationCard = ({
         duration-200
         ${
           read
-            ? "bg-white dark:bg-[var(--color-card)]"
-            : "bg-[#f0f0f0] dark:bg-[#252525]"
+            ? "bg-(--color-card)"
+            : "bg-(--color-tab-bg)"
         }
       `}
     >
@@ -111,8 +111,7 @@ const NotificationCard = ({
                 min-w-48
                 max-w-fit
                 rounded-sm
-                bg-[#f0f0f0]
-                dark:bg-[#252525]
+                bg-(--color-tab-bg)
                 break-words
                 text-[16px]
                 leading-6
@@ -132,8 +131,7 @@ const NotificationCard = ({
                 max-w-fit
                 p-2
                 rounded-sm
-                bg-[#f0f0f0]
-                dark:bg-[#252525]
+                bg-(--color-tab-bg)
                 break-words
                 text-[16px]
                 leading-6

@@ -321,16 +321,14 @@ const ActionModal = ({
               items-center
               justify-center
               rounded-[10px]
-              bg-black
+              bg-(--button-primary-bg)
               text-[15px]
               font-semibold
-              text-white
+              text-(--button-primary-text)
               transition-all
               duration-200
               hover:opacity-90
               active:scale-[0.99]
-              dark:bg-white
-              dark:text-black
             "
           >
             {buttonText}

@@ -1,5 +1,7 @@
 /* ========================================
    Rivo - Design Tokens
+   Palette: paper #F7F7F2 · olive #E4E6C3 · sage #899878
+            ink #222725 · #121113
    ======================================== */
 
 
@@ -10,13 +12,13 @@
 :root {
   /* ---------- Layout ---------- */
 
-  --color-bg: #ffffff;
-  --color-header: rgb(255 255 255 / 60%);
-  --color-card: #ffffff;
-  --color-border: #e5e5e5;
---color-tab-bg: #f5f5f5;
---color-tab-active-bg: #ffffff;
---color-tab-active-border: #e5e5e5;
+  --color-bg: #EFF0E4;
+  --color-header: rgb(239 240 228 / 72%);
+  --color-card: #F7F7F2;
+  --color-border: #DCDFC8;
+--color-tab-bg: #E4E6C3;
+--color-tab-active-bg: #F7F7F2;
+--color-tab-active-border: #CDD1AE;
 
   /* ---------- Border Radius ---------- */
 
@@ -26,11 +28,11 @@
 
   /* ---------- Content ---------- */
 
-  --color-content-primary: #171717;
-  --color-content-secondary: #737373;
-  --color-content-tertiary: #a6a6a6;
-  --color-content-muted: #8a8a8a;
-  --color-content-opposite: #fafafa;
+  --color-content-primary: #121113;
+  --color-content-secondary: #5C6253;
+  --color-content-tertiary: #8F9583;
+  --color-content-muted: #6E7564;
+  --color-content-opposite: #F7F7F2;
 
 
   /* ---------- Status ---------- */
@@ -40,25 +42,25 @@
 
   /* ---------- Brand ---------- */
 
-  --color-brand-main: #3b82f6;
-  --color-brand-secondary: #7e97c0;
-  --color-brand-tertiary: #8d9cb5;
+  --color-brand-main: #556445;
+  --color-brand-secondary: #899878;
+  --color-brand-tertiary: #A9B497;
 
 
  /* ========================================
    Button / Primary
    ======================================== */
 
---button-primary-bg: #0a0a0a;
---button-primary-text: #fafafa;
+--button-primary-bg: #222725;
+--button-primary-text: #F7F7F2;
 --button-primary-border: transparent;
 
---button-primary-hover-bg: rgb(23 23 23 / 90%);
---button-primary-hover-text: #fafafa;
+--button-primary-hover-bg: rgb(34 39 37 / 88%);
+--button-primary-hover-text: #F7F7F2;
 --button-primary-hover-border: transparent;
 
---button-primary-disabled-bg: rgb(23 23 23 / 50%);
---button-primary-disabled-text: rgb(250 250 250 / 50%);
+--button-primary-disabled-bg: rgb(34 39 37 / 45%);
+--button-primary-disabled-text: rgb(247 247 242 / 60%);
 --button-primary-disabled-border: transparent;
 
 
@@ -70,12 +72,12 @@
 --button-secondary-text: var(--color-content-primary);
 --button-secondary-border: var(--color-border);
 
---button-secondary-hover-bg: rgb(0 0 0 / 6%);
+--button-secondary-hover-bg: rgb(137 152 120 / 14%);
 --button-secondary-hover-text: var(--color-content-primary);
 --button-secondary-hover-border: var(--color-border);
 
 --button-secondary-disabled-bg: transparent;
---button-secondary-disabled-text: rgb(23 23 23 / 50%);
+--button-secondary-disabled-text: rgb(18 17 19 / 45%);
 --button-secondary-disabled-border: var(--color-border);
 
 
@@ -87,12 +89,12 @@
 --button-tertiary-text: var(--color-content-primary);
 --button-tertiary-border: transparent;
 
---button-tertiary-hover-bg: rgb(229 229 229 / 80%);
+--button-tertiary-hover-bg: rgb(228 230 195 / 85%);
 --button-tertiary-hover-text: var(--color-content-primary);
 --button-tertiary-hover-border: transparent;
 
---button-tertiary-disabled-bg: rgb(229 229 229 / 25%);
---button-tertiary-disabled-text: rgb(38 38 38 / 25%);
+--button-tertiary-disabled-bg: rgb(228 230 195 / 35%);
+--button-tertiary-disabled-text: rgb(34 39 37 / 30%);
 --button-tertiary-disabled-border: transparent;
 
 
@@ -104,12 +106,12 @@
 --button-pure-text: var(--color-content-primary);
 --button-pure-border: transparent;
 
---button-pure-hover-bg: rgb(0 0 0 / 6%);
+--button-pure-hover-bg: rgb(137 152 120 / 14%);
 --button-pure-hover-text: var(--color-content-primary);
 --button-pure-hover-border: transparent;
 
 --button-pure-disabled-bg: transparent;
---button-pure-disabled-text: rgb(23 23 23 / 25%);
+--button-pure-disabled-text: rgb(18 17 19 / 25%);
 --button-pure-disabled-border: transparent;
 
 
@@ -118,21 +120,21 @@
      Input / Text Field
      ======================================== */
 
-  --input-bg: #ffffff;
-  --input-text: #171717;
-  --input-placeholder: #a6a6a6;
-  --input-border: #e5e5e5;
+  --input-bg: #F7F7F2;
+  --input-text: #121113;
+  --input-placeholder: #8F9583;
+  --input-border: #DCDFC8;
 
   /* ---------- Focus ---------- */
 
-  --input-focus-border: #171717;
+  --input-focus-border: #556445;
 
   /* ---------- Disabled ---------- */
 
-  --input-disabled-bg: #fafafa;
-  --input-disabled-text: #a6a6a6;
-  --input-disabled-placeholder: #a6a6a6;
-  --input-disabled-border: #e5e5e5;
+  --input-disabled-bg: #EFF0E4;
+  --input-disabled-text: #8F9583;
+  --input-disabled-placeholder: #8F9583;
+  --input-disabled-border: #DCDFC8;
 
 
   /* ========================================
@@ -140,18 +142,18 @@
      ======================================== */
 
   --like-button-bg: transparent;
-  --like-button-text: #171717;
-  --like-button-icon: #171717;
+  --like-button-text: #121113;
+  --like-button-icon: #121113;
 
   /* ---------- Hover ---------- */
 
-  --like-button-hover-bg: #262626;
+  --like-button-hover-bg: #222725;
   --like-button-hover-text: #ef4444;
   --like-button-hover-icon: #ef4444;
 
   /* ---------- Active ---------- */
 
-  --like-button-active-bg: #262626;
+  --like-button-active-bg: #222725;
   --like-button-active-text: #ef4444;
   --like-button-active-icon: #ef4444;
 
@@ -161,20 +163,20 @@
      ======================================== */
 
   --chat-button-bg: transparent;
-  --chat-button-text: #171717;
-  --chat-button-icon: #171717;
+  --chat-button-text: #121113;
+  --chat-button-icon: #121113;
 
   /* ---------- Hover ---------- */
 
-  --chat-button-hover-bg: #262626;
-  --chat-button-hover-text: #3b82f6;
-  --chat-button-hover-icon: #3b82f6;
+  --chat-button-hover-bg: #222725;
+  --chat-button-hover-text: #556445;
+  --chat-button-hover-icon: #556445;
 
   /* ---------- Active ---------- */
 
-  --chat-button-active-bg: #262626;
-  --chat-button-active-text: #3b82f6;
-  --chat-button-active-icon: #3b82f6;
+  --chat-button-active-bg: #222725;
+  --chat-button-active-text: #556445;
+  --chat-button-active-icon: #556445;
 }
 
 
@@ -185,20 +187,21 @@
 .dark {
   /* ---------- Layout ---------- */
 
-  --color-bg: #0a0a0a;
-  --color-header: rgb(10 10 10 / 60%);
-  --color-card: #171717;
-  --color-border: #262626;
-  --color-tab-bg: #262626;
---color-tab-active-bg: #303030;
---color-tab-active-border: #454545;
+  --color-bg: #121113;
+  --color-header: rgb(18 17 19 / 72%);
+  --color-card: #222725;
+  --color-border: #323935;
+  --color-tab-bg: #2A302D;
+--color-tab-active-bg: #363D39;
+--color-tab-active-border: #4B5348;
 
 
 /* ---------- Content ---------- */
---color-content-primary: #fafafa;
---color-content-secondary: #a3a3a3;
---color-content-tertiary: #575757;
---color-content-opposite: #171717;
+--color-content-primary: #F7F7F2;
+--color-content-secondary: #B4B9A8;
+--color-content-tertiary: #6C7366;
+--color-content-opposite: #121113;
+--color-content-muted: #9CA390;
 
 
   /* ---------- Status ---------- */
@@ -208,25 +211,25 @@
 
   /* ---------- Brand ---------- */
 
-  --color-brand-main: #3b82f6;
-  --color-brand-secondary: #7e97c0;
-  --color-brand-tertiary: #8d9cb5;
+  --color-brand-main: #E4E6C3;
+  --color-brand-secondary: #899878;
+  --color-brand-tertiary: #A9B497;
 
 
 /* ========================================
    Button / Primary
    ======================================== */
 
---button-primary-bg: #fafafa;
---button-primary-text: #0a0a0a;
+--button-primary-bg: #E4E6C3;
+--button-primary-text: #121113;
 --button-primary-border: transparent;
 
---button-primary-hover-bg: rgb(250 250 250 / 90%);
---button-primary-hover-text: #0a0a0a;
+--button-primary-hover-bg: rgb(228 230 195 / 88%);
+--button-primary-hover-text: #121113;
 --button-primary-hover-border: transparent;
 
---button-primary-disabled-bg: rgb(250 250 250 / 50%);
---button-primary-disabled-text: rgb(23 23 23 / 50%);
+--button-primary-disabled-bg: rgb(228 230 195 / 45%);
+--button-primary-disabled-text: rgb(18 17 19 / 55%);
 --button-primary-disabled-border: transparent;
 
 
@@ -238,12 +241,12 @@
 --button-secondary-text: var(--color-content-primary);
 --button-secondary-border: var(--color-border);
 
---button-secondary-hover-bg: rgb(255 255 255 / 8%);
+--button-secondary-hover-bg: rgb(228 230 195 / 8%);
 --button-secondary-hover-text: var(--color-content-primary);
 --button-secondary-hover-border: var(--color-border);
 
 --button-secondary-disabled-bg: transparent;
---button-secondary-disabled-text: rgb(250 250 250 / 50%);
+--button-secondary-disabled-text: rgb(247 247 242 / 45%);
 --button-secondary-disabled-border: var(--color-border);
 
 
@@ -255,12 +258,12 @@
 --button-tertiary-text: var(--color-content-primary);
 --button-tertiary-border: transparent;
 
---button-tertiary-hover-bg: rgb(38 38 38 / 80%);
+--button-tertiary-hover-bg: rgb(50 57 53 / 80%);
 --button-tertiary-hover-text: var(--color-content-primary);
 --button-tertiary-hover-border: transparent;
 
---button-tertiary-disabled-bg: rgb(38 38 38 / 25%);
---button-tertiary-disabled-text: rgb(229 229 229 / 25%);
+--button-tertiary-disabled-bg: rgb(50 57 53 / 30%);
+--button-tertiary-disabled-text: rgb(247 247 242 / 25%);
 --button-tertiary-disabled-border: transparent;
 
 
@@ -272,32 +275,32 @@
 --button-pure-text: var(--color-content-primary);
 --button-pure-border: transparent;
 
---button-pure-hover-bg: rgb(255 255 255 / 8%);
+--button-pure-hover-bg: rgb(228 230 195 / 8%);
 --button-pure-hover-text: var(--color-content-primary);
 --button-pure-hover-border: transparent;
 
 --button-pure-disabled-bg: transparent;
---button-pure-disabled-text: rgb(250 250 250 / 25%);
+--button-pure-disabled-text: rgb(247 247 242 / 25%);
 --button-pure-disabled-border: transparent;
   /* ========================================
      Input / Text Field
      ======================================== */
 
-  --input-bg: #0a0a0a;
-  --input-text: #fafafa;
-  --input-placeholder: #575757;
-  --input-border: #262626;
+  --input-bg: #1A1D1C;
+  --input-text: #F7F7F2;
+  --input-placeholder: #6C7366;
+  --input-border: #323935;
 
   /* ---------- Focus ---------- */
 
-  --input-focus-border: #fafafa;
+  --input-focus-border: #899878;
 
   /* ---------- Disabled ---------- */
 
-  --input-disabled-bg: #171717;
-  --input-disabled-text: #575757;
-  --input-disabled-placeholder: #575757;
-  --input-disabled-border: #262626;
+  --input-disabled-bg: #222725;
+  --input-disabled-text: #6C7366;
+  --input-disabled-placeholder: #6C7366;
+  --input-disabled-border: #323935;
 
 
   /* ========================================
@@ -305,18 +308,18 @@
      ======================================== */
 
   --like-button-bg: transparent;
-  --like-button-text: #fafafa;
-  --like-button-icon: #fafafa;
+  --like-button-text: #F7F7F2;
+  --like-button-icon: #F7F7F2;
 
   /* ---------- Hover ---------- */
 
-  --like-button-hover-bg: #262626;
+  --like-button-hover-bg: #323935;
   --like-button-hover-text: #ef4444;
   --like-button-hover-icon: #ef4444;
 
   /* ---------- Active ---------- */
 
-  --like-button-active-bg: #262626;
+  --like-button-active-bg: #323935;
   --like-button-active-text: #ef4444;
   --like-button-active-icon: #ef4444;
 
@@ -326,18 +329,18 @@
      ======================================== */
 
   --chat-button-bg: transparent;
-  --chat-button-text: #fafafa;
-  --chat-button-icon: #fafafa;
+  --chat-button-text: #F7F7F2;
+  --chat-button-icon: #F7F7F2;
 
   /* ---------- Hover ---------- */
 
-  --chat-button-hover-bg: #262626;
-  --chat-button-hover-text: #3b82f6;
-  --chat-button-hover-icon: #3b82f6;
+  --chat-button-hover-bg: #323935;
+  --chat-button-hover-text: #E4E6C3;
+  --chat-button-hover-icon: #E4E6C3;
 
   /* ---------- Active ---------- */
 
-  --chat-button-active-bg: #262626;
-  --chat-button-active-text: #3b82f6;
-  --chat-button-active-icon: #3b82f6;
+  --chat-button-active-bg: #323935;
+  --chat-button-active-text: #E4E6C3;
+  --chat-button-active-icon: #E4E6C3;
 }

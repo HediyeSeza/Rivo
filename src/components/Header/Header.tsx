@@ -116,12 +116,12 @@ function Header() {
           gap-4
           px-4
           shadow-sm
-          dark:shadow-[#2c2c2c]
+          dark:shadow-black/40
           backdrop-blur-lg
           transition-all
           duration-300
           dark:border-white/10
-          dark:bg-[#0A0A0A99]
+          bg-(--color-header)
           sm:px-5
           lg:px-6
         "

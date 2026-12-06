@@ -14,18 +14,12 @@ const Loading: FC = () => {
     <div
       role="status"
       aria-label="Loading page"
-      className={`flex min-h-[calc(100dvh-64px)] w-full items-center justify-center transition-colors duration-300 ${
-        isDark ? "bg-[#09090b]" : "bg-white"
-      }`}
+      className="flex min-h-[calc(100dvh-64px)] w-full items-center justify-center bg-(--color-bg) transition-colors duration-300"
     >
       <div className="flex -translate-y-40 flex-col items-center gap-3 text-center">
         <div className="relative flex h-11 w-11 items-center justify-center sm:h-12 sm:w-12">
           <div
-            className={`absolute inset-0 animate-spin rounded-full border-2 border-l-transparent ${
-              isDark
-                ? "border-b-white border-r-white border-t-white"
-                : "border-b-black border-r-black border-t-black"
-            }`}
+            className={`absolute inset-0 animate-spin rounded-full border-2 border-l-transparent border-(--color-content-primary)`}
           />
 
           <img
@@ -37,17 +31,13 @@ const Loading: FC = () => {
 
         <div className="flex flex-col items-center">
           <h2
-            className={`text-[14px] font-bold sm:text-base ${
-              isDark ? "text-white" : "text-black"
-            }`}
+            className={`text-[14px] font-bold sm:text-base text-(--color-content-primary)`}
           >
             Loading Page
           </h2>
 
           <p
-            className={`mt-0.5 text-[9px] font-light sm:mt-1 sm:text-[11px] ${
-              isDark ? "text-zinc-400" : "text-zinc-500"
-            }`}
+            className={`mt-0.5 text-[9px] font-light sm:mt-1 sm:text-[11px] text-(--color-content-secondary)`}
           >
             Please wait...
           </p>

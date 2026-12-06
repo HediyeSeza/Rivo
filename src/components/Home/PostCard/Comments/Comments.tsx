@@ -211,18 +211,17 @@ const Comments = ({
       justify-between
       gap-3
       rounded-xl
-      bg-black
-      dark:bg-gray-100
+      bg-(--button-primary-bg)
       px-4
       py-3
       ${comments.length > 0 ? "mt-5" : ""}
     `}
         >
           <div className="min-w-0">
-            <p className="text-[18px] font-bold text-white dark:text-black">
+            <p className="text-[18px] font-bold text-(--button-primary-text)">
               You are signed out
             </p>
-            <p className="text-[14px] text-white dark:text-black font-light">
+            <p className="text-[14px] text-(--button-primary-text) font-light">
               Sign in to write a comment
             </p>
           </div>
@@ -232,14 +231,12 @@ const Comments = ({
             className="
         shrink-0
         rounded-lg
-        bg-white
-        dark:bg-black
+        bg-(--button-primary-text)
         px-4
         py-2
         text-[13px]
         font-semibold
-        text-black
-        dark:text-white
+        text-(--button-primary-bg)
         transition-opacity
         duration-200
         hover:opacity-80

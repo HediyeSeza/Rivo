@@ -25,7 +25,7 @@ const SuccessModal: FC<SuccessModalProps> = ({ message }) => {
         rounded-2xl
         border
         border-black/[0.08]
-        bg-white/95
+        bg-(--color-card)/95
         px-4
         py-3
         text-(--color-content-primary)
@@ -34,7 +34,6 @@ const SuccessModal: FC<SuccessModalProps> = ({ message }) => {
         transition-all
         duration-200
         dark:border-white/[0.12]
-        dark:bg-[#18181b]/95
         dark:shadow-[0_8px_30px_rgb(0,0,0,0.4),0_2px_16px_rgba(16,185,129,0.18)]
       "
     >

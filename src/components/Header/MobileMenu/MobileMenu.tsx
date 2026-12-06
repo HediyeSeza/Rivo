@@ -67,7 +67,7 @@ const MobileMenu = ({ isOpen, onClose }: MobileMenuProps) => {
 
         {/* Menu */}
         <div
-          className={`pointer-events-auto absolute right-0 top-0 z-10 h-[100rem] w-[75%] bg-white px-5 py-6 transition-transform duration-300 ease-in-out dark:bg-black ${
+          className={`pointer-events-auto absolute right-0 top-0 z-10 h-[100rem] w-[75%] bg-(--color-bg) px-5 py-6 transition-transform duration-300 ease-in-out ${
             isOpen ? "translate-x-0" : "translate-x-full"
           }`}
         >
@@ -90,8 +90,7 @@ const MobileMenu = ({ isOpen, onClose }: MobileMenuProps) => {
                 cursor-pointer
                 text-2xl
                 font-light
-                text-gray-600
-                dark:text-gray-400
+                text-(--color-content-secondary)
               "
               aria-label="Close menu"
             >

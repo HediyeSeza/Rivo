@@ -244,13 +244,11 @@ const PostCard = ({
         w-full
         rounded-xl
         border
-        border-[#E5E5E5]
-        bg-white
+        border-(--color-border)
+        bg-(--color-card)
         p-5
         shadow-sm
         text-[var(--color-content-primary)]
-        dark:border-[#313131]
-        dark:bg-[#191919]
       "
     >
       {/* =========================================

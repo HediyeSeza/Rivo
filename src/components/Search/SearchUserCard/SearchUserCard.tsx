@@ -167,12 +167,9 @@ const SearchUserCard = ({
                 dark:hover:bg-white/5
               `
               : `
-                bg-black
-                text-white
-                hover:bg-black/80
-                dark:bg-white
-                dark:text-black
-                dark:hover:bg-white/80
+                bg-(--button-primary-bg)
+                text-(--button-primary-text)
+                hover:bg-(--button-primary-hover-bg)
               `
           }
         `}
