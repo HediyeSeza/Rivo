@@ -1,6 +1,5 @@
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
-import { useTheme } from "../../../context/ThemeContext";
 import Button from "../../common/Button/Button";
 import Input from "../../common/Input/Input";
 import backIcon from "../../../assets/icons/Light/back.svg";
@@ -13,7 +12,6 @@ import "./LoginForm.css";
 
 const LoginForm = () => {
   const navigate = useNavigate();
-  const { theme } = useTheme();
   const { signIn } = useAuth();
   const [showPassword, setShowPassword] = useState(false);
   const [formData, setFormData] = useState({
@@ -174,7 +172,7 @@ const LoginForm = () => {
 
           <div className="login-form-image-placeholder">
             <img
-              src={theme === "dark" ? "/Rivo-dark.png" : "/Rivo.png"}
+              src="/Rivo-dark.png"
               alt="Rivo Logo"
               className="login-form-image"
             />
