@@ -6,7 +6,6 @@ import { createComment, type PostComment } from "../../../../services/postApi";
 
 import { useAuth } from "../../../../context/AuthContext";
 
-import avatarImage from "../../../../assets/Avatar/a.png";
 
 import { Link } from "react-router-dom";
 
@@ -108,7 +107,7 @@ const Comments = ({
       ${comments.length > 0 ? "mt-5" : ""}
     `}
         >
-          <Avatar src={user.image || avatarImage} alt="Your avatar" size={36} />
+          <Avatar src={user.image || undefined} alt="Your avatar" size={36} />
 
           <div className="min-w-0 flex-1">
             {replyingTo && (

@@ -7,7 +7,6 @@ import type { User } from "../../../types/user";
 import Avatar from "../../common/Avatar/Avatar";
 import Icon from "../../common/Icon/Icon";
 
-import avatarImage from "../../../assets/Avatar/a.png";
 
 interface EditProfileModalProps {
   isOpen: boolean;
@@ -208,7 +207,7 @@ const EditProfileModal = ({
               "
             >
               <Avatar
-                src={user.image || avatarImage}
+                src={user.image || undefined}
                 alt={`${user.name} avatar`}
                 size={64}
               />

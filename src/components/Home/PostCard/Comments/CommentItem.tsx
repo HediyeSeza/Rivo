@@ -6,7 +6,6 @@ import Icon from "../../../common/Icon/Icon";
 import ConfirmModal from "../../../common/Modal/ConfirmModal";
 import EditableContent from "../../../common/EditableContent/EditableContent";
 
-import avatarImage from "../../../../assets/Avatar/a.png";
 
 import {
   deleteComment,
@@ -119,7 +118,7 @@ const CommentItem = ({
       {/* Main Comment */}
       <div className="flex items-start gap-3">
         <Avatar
-          src={comment.author.image || avatarImage}
+          src={comment.author.image || undefined}
           alt={`${comment.author.name} avatar`}
           size={36}
         />

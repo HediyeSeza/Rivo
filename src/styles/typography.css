@@ -20,10 +20,26 @@
   font-display: swap;
 }
 
+/* Yekan Bakh draws 0-9 as Persian digits (۰۱۲). The UI is in English, so
+   Latin digits come from the system font; every other character stays Yekan Bakh. */
+@font-face {
+  font-family: 'Rivo Digits';
+  src: local('Segoe UI'), local('SegoeUI'), local('Roboto'), local('Helvetica Neue'), local('Arial');
+  font-weight: 400;
+  unicode-range: U+0030-0039;
+}
+
+@font-face {
+  font-family: 'Rivo Digits';
+  src: local('Segoe UI Bold'), local('SegoeUI-Bold'), local('Roboto Bold'), local('Roboto-Bold'), local('HelveticaNeue-Bold'), local('Arial Bold'), local('Arial-BoldMT');
+  font-weight: 700;
+  unicode-range: U+0030-0039;
+}
+
 :root {
   /* ---------- Font Family ---------- */
 
-  --font-family-base: 'Yekan Bakh', sans-serif;
+  --font-family-base: 'Rivo Digits', 'Yekan Bakh', sans-serif;
 
   /* ---------- Font Size ---------- */
 

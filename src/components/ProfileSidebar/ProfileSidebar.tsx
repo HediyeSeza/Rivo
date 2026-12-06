@@ -1,6 +1,5 @@
 import Icon from "../common/Icon/Icon";
 import Avatar from "../common/Avatar/Avatar";
-import avatarImage from "../../assets/Avatar/a.png";
 import { useState } from "react";
 import type { User } from "../../services/userApi";
 import { getUsernameFromEmail } from "../../utils/getUsernameFromEmail";
@@ -15,7 +14,7 @@ const ProfileSidebar = ({ user }: ProfileSidebarProps) => {
     return null;
   }
 
-  const profileAvatar = user.image || avatarImage;
+  const profileAvatar = user.image || undefined;
 
   const [followListTab, setFollowListTab] = useState<
     "followers" | "following" | null

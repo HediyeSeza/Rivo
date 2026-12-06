@@ -6,7 +6,6 @@ import Avatar from "../../common/Avatar/Avatar";
 import LikeButton from "../../common/Selection/LikeButton/LikeButton";
 import EditableContent from "../../common/EditableContent/EditableContent";
 
-import avatarImage from "../../../assets/Avatar/a.png";
 
 import {
   type PostComment,
@@ -271,7 +270,7 @@ const PostCard = ({
           aria-label={`View ${name}'s profile`}
         >
           <Avatar
-            src={avatar || avatarImage}
+            src={avatar}
             alt={`${name} avatar`}
             size={40}
           />

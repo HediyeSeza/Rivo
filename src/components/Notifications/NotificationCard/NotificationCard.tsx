@@ -10,7 +10,6 @@ import heartLight from "../../../assets/icons/Light/Name=Heart.svg";
 import chatDark from "../../../assets/icons/Dark/Name=Chat.svg";
 import chatLight from "../../../assets/icons/Light/Name=Chat.svg";
 
-import avatarImage from "../../../assets/Avatar/a.png";
 
 interface NotificationCardProps {
   type: "LIKE" | "COMMENT" | "FOLLOW";
@@ -68,7 +67,7 @@ const NotificationCard = ({
       <div className="flex items-start gap-3">
         {/* Avatar */}
         <Avatar
-          src={avatar || avatarImage}
+          src={avatar}
           alt={`${username} avatar`}
           size={40}
         />

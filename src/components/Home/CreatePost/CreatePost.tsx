@@ -6,7 +6,6 @@ import Icon from "../../common/Icon/Icon";
 import { useTheme } from "../../../context/ThemeContext";
 import { useAuth } from "../../../context/AuthContext";
 
-import avatarImage from "../../../assets/Avatar/a.png";
 
 import sendDark from "../../../assets/icons/Dark/Send.svg";
 import sendLight from "../../../assets/icons/Light/Send.svg";
@@ -31,7 +30,7 @@ const CreatePost = ({ onPostCreated }: CreatePostProps) => {
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
-  const userAvatar = user?.image || avatarImage;
+  const userAvatar = user?.image || undefined;
 
   const handleImagePick = () => {
     if (isSubmitting) {

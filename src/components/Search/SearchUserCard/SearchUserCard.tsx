@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 
 import type { User } from "../../../types/user";
+import Icon from "../../common/Icon/Icon";
 
 import { toggleFollowUser } from "../../../services/userApi";
 
@@ -101,15 +102,12 @@ const SearchUserCard = ({
               items-center
               justify-center
               rounded-full
-              bg-[var(--color-background-tertiary)]
-              text-[18px]
-              font-semibold
-              text-[var(--color-content-primary)]
+              border
+              border-[var(--color-border)]
+              bg-[var(--color-bg)]
             "
           >
-            {user.name
-              .charAt(0)
-              .toUpperCase()}
+            <Icon name="Person" size={28} alt="" />
           </div>
         )}
       </div>

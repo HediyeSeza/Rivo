@@ -1,15 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 
 import { CDN_BASE } from "../../../services/config";
-
-const AVATAR_COLORS = [
-  "#E17076",
-  "#7BC862",
-  "#E5CA77",
-  "#65AADD",
-  "#A695E7",
-  "#EE7AAE",
-];
+import Icon from "../../common/Icon/Icon";
 
 interface ProfilePhotoProps {
   image?: string | null;
@@ -44,20 +36,6 @@ function resolveAvatarUrl(image?: string | null) {
   return `${CDN_BASE}/${uuid}/`;
 }
 
-function getInitial(name: string) {
-  return name.trim().charAt(0).toUpperCase() || "U";
-}
-
-function getAvatarColor(name: string) {
-  let hash = 0;
-
-  for (let index = 0; index < name.length; index += 1) {
-    hash = name.charCodeAt(index) + ((hash << 5) - hash);
-  }
-
-  return AVATAR_COLORS[Math.abs(hash) % AVATAR_COLORS.length];
-}
-
 const ProfilePhoto = ({
   image,
   name,
@@ -73,8 +51,6 @@ const ProfilePhoto = ({
 
   const avatarUrl = useMemo(() => resolveAvatarUrl(image), [image]);
   const hasPhoto = Boolean(avatarUrl);
-  const initial = getInitial(name);
-  const fallbackColor = getAvatarColor(name);
 
   const isMobile = useMemo(() => {
     if (typeof navigator === "undefined") {
@@ -174,11 +150,8 @@ const ProfilePhoto = ({
             className="h-full w-full object-cover"
           />
         ) : (
-          <span
-            className="flex h-full w-full items-center justify-center text-[32px] font-semibold text-white sm:text-[36px]"
-            style={{ backgroundColor: fallbackColor }}
-          >
-            {initial}
+          <span className="flex h-full w-full items-center justify-center bg-[var(--color-bg)]">
+            <Icon name="Person" size={32} alt="" />
           </span>
         )}
 
