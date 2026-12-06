@@ -52,8 +52,8 @@
 
 .login-form-image-placeholder {
   background:
-    radial-gradient(circle at 78%% 18%%, rgb(141 169 196 / 35%%), transparent 55%%),
-    linear-gradient(150deg, #134074 0%%, #13315C 55%%, #0B2545 100%%);
+    radial-gradient(circle at 78% 18%, rgb(173 181 189 / 28%), transparent 55%),
+    linear-gradient(150deg, #495057 0%, #343A40 50%, #212529 100%);
   min-height: 400px;
   display: flex;
   align-items: center;
@@ -235,8 +235,8 @@
 
 .dark .login-form-image-placeholder {
   background:
-    radial-gradient(circle at 78%% 18%%, rgb(141 169 196 / 22%%), transparent 55%%),
-    linear-gradient(150deg, #1F4677 0%%, #134074 55%%, #13315C 100%%);
+    radial-gradient(circle at 78% 18%, rgb(173 181 189 / 20%), transparent 55%),
+    linear-gradient(150deg, #495057 0%, #3A4148 55%, #343A40 100%);
 }
 
 @media (max-width: 640px) {
