@@ -9,4 +9,4 @@ export const API_BASE_URL: string =
 
 // Uploadcare CDN for avatars and post images.
 export const CDN_BASE: string =
-  import.meta.env.VITE_CDN_URL || "https://1p5nep1spk.ucarecd.net";
+  import.meta.env.VITE_CDN_URL || "https://5rf7km7gwy.ucarecd.net";
